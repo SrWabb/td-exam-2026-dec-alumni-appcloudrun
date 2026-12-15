@@ -39,7 +39,7 @@ jobs:
         gcloud run deploy python-appcloudrun \
             --image="$IMAGE_NAME" \
             --region=us-central1 \
-            --platform="kubernetes" \
+            --platform="gke" \
             --allow-unauthenticated \
             --port=8080 \
             --set-env-vars VERSION=2.0-abbayarri \
